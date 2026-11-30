@@ -1,0 +1,14 @@
+{
+  "name": "star-finance-devdb",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Local embedded PostgreSQL for development and testing (no Docker/Homebrew required).",
+  "scripts": {
+    "start": "node pg.mjs start",
+    "stop": "node pg.mjs stop"
+  },
+  "dependencies": {
+    "embedded-postgres": "^19.0.0-beta.20"
+  }
+}
