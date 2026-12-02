@@ -27,7 +27,7 @@ import type {
   User,
 } from '../types/api'
 
-const API_BASE = import.meta.env.VITE_API_BASE_URL || '/api'
+const API_BASE = '/api'
 const CSRF_HEADER_NAME = 'X-Requested-With'
 const CSRF_HEADER_VALUE = 'StarFinance'
 
